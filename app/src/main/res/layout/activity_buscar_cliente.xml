@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".main.vistas.PantallaBuscarCliente">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp">
+
+                <ImageView
+                    android:id="@+id/close_button"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_close"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentStart="true"
+                    app:tint="@color/Sstr4" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Buscar Cliente"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/Sstr4"
+                    android:layout_centerInParent="true"/>
+
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nombre y apellidos del Cliente"
+                android:textStyle="bold"
+                android:textColor="@color/Sstr4"
+                android:textSize="20dp"
+                android:paddingBottom="5dp"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_client_name"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nombre"
+                android:layout_marginBottom="16dp"
+                android:background="@color/Sstr6">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_client_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textCapWords"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_client_apellido"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Apellidos"
+                android:layout_marginBottom="16dp"
+                android:background="@color/Sstr6">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_client_apellido"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textCapWords"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_buscar_cliente"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Buscar Cliente"
+                android:backgroundTint="@color/Sstr7"
+                app:cornerRadius="16dp"/>
+
+            <TextView
+                android:id="@+id/tv_resultado_cliente"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Datos del cliente aparecerán aquí"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                android:paddingTop="8dp"
+                android:visibility="gone"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_nuevo_trabajo"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Nuevo Trabajo"
+                android:backgroundTint="@color/Sstr5"
+                app:cornerRadius="16dp"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
