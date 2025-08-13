@@ -1,0 +1,3 @@
+There's a folder called DB_loaded, and the default password for the only user that exists is
+user: admin
+password: admin
