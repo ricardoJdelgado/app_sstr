@@ -102,7 +102,7 @@ public abstract class AppDatabase extends RoomDatabase {
                     trabajadorDAO trabajadorDao = database.trabajadorDAO();
                     if(trabajadorDao.countTrabajadores() == 0){
                         trabajadorDao.insertAll(List.of(
-                                new entidadTrabajador("Benedicto Delgado Gaspar","984681214","Maestro")));
+                                new entidadTrabajador("Master","984687844","Maestro")));
                     }
                     usersDAO usersDao = database.usersDAO();
                     if(usersDao.countUsers() == 0){
